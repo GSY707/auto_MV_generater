@@ -149,4 +149,4 @@ python main.py --once "帮我创作一首关于夏天的流行歌曲"
 
 ## 📄 许可证
 
-本项目使用 [AGPL-3.0](LICENSE) 许可证。
+本项目使用 [AOL-Network-NA-1.0](LICENSE) 许可证。
